@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator | Discover Your Journey</title>
+    <meta name="description" content="A premium, accurate age calculator to track your lifetime down to the day. Built with elegance and precision.">
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1>Age <span>Calculator</span></h1>
+            <p>Determine your precise age in years, months, and days.</p>
+        </header>
+
+        <section class="calculator-card">
+            <div class="input-group">
+                <label for="dob">Enter your Date of Birth</label>
+                <div class="input-wrapper">
+                    <input type="date" id="dob" required>
+                    <button id="calculate-btn">Calculate Age</button>
+                </div>
+            </div>
+
+            <div class="results" id="results">
+                <div class="result-item">
+                    <span class="value" id="years">-</span>
+                    <span class="label">Years</span>
+                </div>
+                <div class="result-item">
+                    <span class="value" id="months">-</span>
+                    <span class="label">Months</span>
+                </div>
+                <div class="result-item">
+                    <span class="value" id="days">-</span>
+                    <span class="label">Days</span>
+                </div>
+            </div>
+
+            <div class="error-message" id="error-message"></div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Age Calculator. Designed with &hearts;</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
